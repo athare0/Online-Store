@@ -1,6 +1,7 @@
 #User story creation
 ## Online vegetable and fruit store
 ###US-1:ADMIN
+#
 As a admin,I want to manage my online store activities,so that people should work and get served by us without any conflict
 ###US-2:Admin Login
 As a Admin ,I want to log in my system,so that i can manage system well
